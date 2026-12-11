@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -22,144 +23,278 @@
                       choose Open with Live Server.
     -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>: <title>Domains | Zyreen Portugal</title>
+    <title>Domains | Zyreen Portugal</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
-<!-- ===== Lesson code starts here ===== -->
-<a class="skip-link" href="#main-content">Skip to main content</a>
-<!-- ===== Lesson code ends here ===== -->
 
-<header class="site-header">
-    <div class="logo">
-        <a href="index.html" class="logo":>Zyreen Portugal</a>
-    </div>
-<!-- ===== Lesson code starts here ===== -->
-<nav class="main-nav" aria-label="Main Navigation">
-    <ul class="nav-links">
-        <li><a href="index.html">Home</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="projects.html">Projects</a></li>
-        <li><a href="domains.html" class="active" aria-current="page">Domains</a></li>
-        <li><a href="reflections.html">Reflections</a></li>
-        <li><a href="contact.html">Contact</a></li>
-    </ul>
-</nav>
-<!-- ===== Lesson code ends here ===== -->
-</header>
+    <!-- ===== Lesson code starts here ===== -->
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <!-- ===== Lesson code ends here ===== -->
 
-<!-- ===== Lesson code starts here ===== -->
-<main id="main-content" class="container">
-<!-- ===== Lesson code ends here ===== -->
-    <section class="hero-section">
-        <h1>E-Portfolio Components</h1>
-        <p class="subtitle">Every HTML and CSS example from the e-portfolio lesson on one page</p>
-    </section>
-
-    <section class="project-group">
-        <h2>Artifact Cards</h2>
-        <div class="cards-grid">
-<!-- ===== Lesson code starts here ===== -->
-<article class="card">
-    <h3>Payroll Computation Flowchart</h3>
-    <p class="artifact-meta">Laboratory Exercise 1 | Flowchart | Skills: sequence, input and output</p>
-    <figure>
-        <img src="assets/images/payroll-flowchart.webp" alt="Flowchart that starts, inputs hours and rate, computes gross pay as hours times rate, subtracts deductions to get net pay, displays net pay, and ends" width="800" height="450">
-        <figcaption>Payroll flowchart drawn with ISO symbols.</figcaption>
-    </figure>
-    <p><strong>What I did:</strong> I turned a part-time worker's payslip into a flowchart, using parallelograms for input and output and rectangles for the gross and net pay computations.</p>
-    <p><strong>What I learned:</strong> Computing net pay before gross pay gives a wrong answer, so the order of steps is part of the logic.</p>
-</article>
-
-<article class="card">
-    <h3>Morning Commute Algorithm</h3>
-    <p class="artifact-meta">Laboratory Exercise 1 | Pseudocode | Skills: selection, decomposition</p>
-    <pre><code>START
-INPUT minutesLeft, cash
-IF minutesLeft &lt; 15 AND cash &gt;= 40 THEN
-    DISPLAY "Ride a tricycle"
-ELSE IF cash &gt;= 15 THEN
-    DISPLAY "Ride a jeepney"
-ELSE
-    DISPLAY "Walk and leave earlier tomorrow"
-END IF
-END</code></pre>
-    <p><strong>What I did:</strong> I wrote pseudocode that chooses how I get to campus, based on the minutes left before class and the cash in my wallet.</p>
-    <p><strong>What I learned:</strong> The order of the conditions matters. If the jeepney check came first, the tricycle branch would never run.</p>
-</article>
-<!-- ===== Lesson code ends here ===== -->
+    <header class="site-header">
+        <div class="logo">
+            <a href="index.html" class="logo">Zyreen Portugal</a>
         </div>
-    </section>
 
-    <section class="project-group">
-        <h2>Reflection Block</h2>
-<!-- ===== Lesson code starts here ===== -->
-<article class="reflection">
-    <h3>The Farm Drone Case Study</h3>
-    <p class="artifact-meta">Laboratory Exercise 5 | Ethics case study</p>
-    <p><strong>What happened:</strong> My group analyzed a company whose crop-monitoring drones also filmed backyards and trained face recognition without consent. I mapped the stakeholders and matched each problem to the ACM Code of Ethics.</p>
-    <p><strong>So what:</strong> I first thought the drones were fine because they saved farmers money. The case showed me that a useful system can still cause harm when the people it records are never asked.</p>
-    <p><strong>Now what:</strong> Before I build any app that collects data, I will write down what data it needs, and leave out the rest.</p>
-</article>
-<!-- ===== Lesson code ends here ===== -->
-    </section>
+        <!-- ===== Lesson code starts here ===== -->
+        <nav class="main-nav" aria-label="Main Navigation">
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="domains.html" class="active" aria-current="page">Domains</a></li>
+                <li><a href="reflections.html">Reflections</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <!-- ===== Lesson code ends here ===== -->
+    </header>
 
-    <section class="project-group">
-        <h2>Domain Card and Accessible Table</h2>
-        <div class="cards-grid">
-<!-- ===== Lesson code starts here ===== -->
-<article class="card">
-    <h3>Disaster Risk Reduction: Flood Warnings</h3>
-    <p class="artifact-meta">Field 2 | Environmental computing</p>
-    <p><strong>What computing does:</strong> River level sensors and rain gauges send readings to a server, which compares them with alert thresholds and sends SMS warnings.</p>
-    <p><strong>Why it matters here:</strong> Towns in the Bicol River basin get earlier warnings, so families in low-lying areas can evacuate before the water rises.</p>
-</article>
-<!-- ===== Lesson code ends here ===== -->
-        </div>
-<!-- ===== Lesson code starts here ===== -->
-<div class="table-wrap" tabindex="0" role="region" aria-labelledby="llm-table-caption">
-<table>
-    <caption id="llm-table-caption">One benefit and one risk of Large Language Models</caption>
-    <thead>
-        <tr>
-            <th scope="col">Aspect</th>
-            <th scope="col">Example</th>
-            <th scope="col">What a responsible user does</th>
-        </tr>
-    </thead>
-    <tbody>
-        <tr>
-            <th scope="row">Benefit</th>
-            <td>Explains a hard idea, such as Flexbox axes, in simpler words and with new examples until it makes sense.</td>
-            <td>Uses it as a tutor, then writes the code alone.</td>
-        </tr>
-        <tr>
-            <th scope="row">Risk</th>
-            <td>Hallucination: it can invent facts, sources, or code functions that do not exist.</td>
-            <td>Checks every claim against a trusted source before using it.</td>
-        </tr>
-    </tbody>
-</table>
-</div>
-<!-- ===== Lesson code ends here ===== -->
-    </section>
+    <!-- ===== Lesson code starts here ===== -->
+    <main id="main-content" class="container">
+    <!-- ===== Lesson code ends here ===== -->
 
-<!-- ===== Lesson code starts here ===== -->
-<aside class="quick-facts">
-    <h2>Sources</h2>
-    <ul class="source-list">
-        <li><a href="https://www.pagasa.dost.gov.ph/" target="_blank" rel="noopener noreferrer">PAGASA: weather and flood information</a></li>
-        <li><a href="https://doh.gov.ph/" target="_blank" rel="noopener noreferrer">Department of Health</a></li>
-        <li><a href="https://privacy.gov.ph/" target="_blank" rel="noopener noreferrer">National Privacy Commission</a></li>
-        <li><cite>Applied Computing Domains, Emerging Technologies, and Professional Ethics</cite>, CCCS 101 lesson</li>
-    </ul>
-</aside>
-<!-- ===== Lesson code ends here ===== -->
-</main>
+        <section class="hero-section">
+            <h1>Applied Computing &amp; Local Tech Trends</h1>
 
-<footer class="site-footer">
-    <p>&copy; 2026 Student Name | Camarines Sur Polytechnic Colleges, Nabua, Camarines Sur.</p>
-    <p>Built with Semantic HTML5 and Vanilla CSS. Validated via W3C Standards.</p>
-</footer>
+            <p>
+                Exploring specialized computing fields, emerging innovations,
+                and local community technology solutions.
+            </p>
+        </section>
+
+        <!-- Section 1: Applied Computing Domains -->
+        <section id="applied-fields" class="domain-group">
+            <h2>Applied Computing Domains</h2>
+
+            <div class="class-grid">
+
+                <!-- Domain 1: Software Engineering -->
+                <article class="card">
+                    <h3>Software Engineering &amp; Web Technologies</h3>
+
+                    <p>
+                        <strong>Overview:</strong>
+                        Focuses on the systematic design, development,
+                        testing, and maintenance of accessible web
+                        applications and software systems.
+                    </p>
+
+                    <p>
+                        <strong>Core Concepts:</strong>
+                        HTML5, CSS design tokens, version control
+                        (Git), modular JavaScript, and WCAG accessibility
+                        standards.
+                    </p>
+
+                    <p>
+                        <strong>Relevance:</strong>
+                        Helps build and maintain digital applications that people use in their daily lives.
+                    </p>
+                </article>
+
+                <!-- Domain 2: Cybersecurity -->
+                <article class="card">
+                    <h3>Cybersecurity &amp; Information Assurance</h3>
+
+                    <p>
+                        <strong>Overview:</strong>
+                        Protects web applications, computer networks, and data from cyber attacks and other unauthorized activities.
+                    </p>
+
+                    <p>
+                        <strong>Core Concepts:</strong>
+                        Password hashing, encryption, authentication, SQL injection and XSS, input validation, and keeping libraries updated.
+                    </p>
+
+                    <p>
+                        <strong>Relevance:</strong>
+                        Essential for protecting personal privacy, assets, and other information that are prone to malicious intent.
+                    </p>
+                </article>
+
+                <!-- Domain 3: Data Science & AI -->
+                <article class="card">
+                    <h3>Data Science &amp; Artificial Intelligence</h3>
+
+                    <p>
+                        <strong>Overview:</strong>
+                        Combines computational algorithms, statistical modeling, and machine learning to turn them into useful information.
+                    </p>
+
+                    <p>
+                        <strong>Core Concepts:</strong>
+                        Data collection and analysis, algorithmic patterns, and machine learning.
+                    </p>
+
+                    <p>
+                        <strong>Relevance:</strong>
+                        Improves security, decision-making, and helps distinguish malicious activities.
+                    </p>
+                </article>
+
+                <!-- Section 4: Healthcare -->
+                <article class="card">
+                    <h3>Healthcare</h3>
+
+                    <p>
+                        <strong>What Computing Does:</strong>
+                        It helps in storing and organizing medical records and appointments of the patients.
+                    </p>
+
+                    <p>
+                        <strong>Why It Matters Here:</strong>
+                        Digital technologies can help our healthcare facilities perform better and provide efficient services. Additionally, improving data protection is a must in maintaining patients' privacy.
+                    </p>
+                </article>
+
+                <!-- Section 5: Disaster Response -->
+                <article class="card">
+                    <h3>Disaster Response</h3>
+
+                    <p>
+                        <strong>What Computing Does:</strong>
+                        This helps in disseminating announcements and trace possible weather conditions that may affect the community.
+                    </p>
+
+                    <p>
+                        <strong>Why It Matters Here:</strong>
+                        Communities will be aware of the possible risks and hazards, giving them time to prepare to evacuate.
+                    </p>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Section 2: Emerging Technology Trend -->
+        <section id="emerging-tech" class="domain-group">
+            <h2>Emerging Technology Trend</h2>
+
+            <article class="card">
+                <h3>Generative AI &amp; Intelligent Automation in Education</h3>
+
+                <p>
+                    <strong>Overview:</strong>
+                    Generative AI models now are used in merging massive amounts of data to provide instant information.
+                </p>
+
+                <p>
+                    <strong>Key Drivers &amp; Impact:</strong>
+                    Large language models (LLMs) like Gemini and ChatGPT help in parsing complex ideas into small and easy to understand data.
+                </p>
+
+                <p>
+                    <strong>Ethical Considerations:</strong>
+                    Over-reliance on AI can hinder one's foundational problem-solving skills. Hence, providing students at least enough background could help a lot rather than making them feel bombarded with information.
+                </p>
+            </article>
+
+            <div class="table-wrapper"
+                 role="region"
+                 aria-labelledby="ai-table-caption"
+                 tabindex="0">
+
+                <table>
+                    <caption id="ai-table-caption">
+                        Benefits and Risks of Generative AI in Education
+                    </caption>
+
+                    <thead>
+                        <tr>
+                            <th scope="col">Aspect</th>
+                            <th scope="col">Explanation</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <th scope="row">Benefit</th>
+                            <td>
+                                Provides students with learning assistance,
+                                explanations, and coding feedback.
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">Risk</th>
+                            <td>
+                                Excessive dependence on AI may weaken
+                                independent thinking and problem-solving skills.
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Section 3: Local Technology Needs -->
+        <section id="local-needs" class="domain-group">
+            <h2>Local Technology Need</h2>
+
+            <article class="card">
+                <h3>Automated Barangay Information &amp; Certificate Portal</h3>
+
+                <h4>The Need</h4>
+                <p>
+                    Residents often experience delays when requesting barangay certificates, clearance, and other documents.
+                </p>
+
+                <h4>Who Is Affected</h4>
+                <p>
+                    Residents of local barangays in Nabua, Camarines Sur who need documents from barangays.
+                </p>
+
+                <h4>A Computing Solution</h4>
+                <p>
+                    Develop a secure web portal which can be used by the residents in requesting documents online which notifies the barangay officials regarding their concerns, keeping the transaction organized and less hassle.
+                </p>
+
+                <h4>A Risk to Manage</h4>
+                <p>
+                    Residents' personal information may be exposed and stolen by unauthorized people.
+                </p>
+            </article>
+        </section>
+
+        <aside class="sources">
+            <h2>References &amp; Sources</h2>
+
+            <ul>
+                <li>
+                    <a href="https://www.who.int/"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        World Health Organization
+                    </a>
+                </li>
+
+                <li>
+                    <a href="https://www.pagasa.dost.gov.ph/"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Philippine Atmospheric, Geophysical and
+                        Astronomical Services Administration
+                    </a>
+                </li>
+
+                <li>
+                    <a href="https://www.privacy.gov.ph/"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        National Privacy Commission
+                    </a>
+                </li>
+            </ul>
+        </aside>
+
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; 2026 Zyreen Portugal | Camarines Sur Polytechnic Colleges, Nabua, Camarines Sur.</p>
+        <p>Built with Semantic HTML5 and Vanilla CSS. Validated via W3C Standards.</p>
+    </footer>
+
 </body>
 </html>
